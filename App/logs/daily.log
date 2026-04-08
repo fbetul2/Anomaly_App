@@ -1,0 +1,484 @@
+2026-01-16 18:02:18 - INFO - loan_data yüklendi. 52000 satýr.
+2026-01-16 18:05:32 - INFO - loan_data yüklendi. 52000 satýr.
+2026-01-16 18:05:56 - INFO - ML Çalýþtý: Local Outlier Factor (Yoðunluk), Bulunan: 256
+2026-01-16 18:07:51 - INFO - isci yüklendi. 70 satýr.
+2026-01-16 18:09:21 - INFO - isci yüklendi. 70 satýr.
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:29 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:30 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:31 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:32 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:47:33 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:48:59 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 18:49:53 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 20:44:58 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-16 20:49:15 - INFO - Kayýt güncellendi: 1833 adet. Tablo: retail_sales, Sütun: Quantity
+2026-01-16 20:49:15 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-16 20:54:09 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1808
+2026-01-16 21:00:48 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-16 21:08:47 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1210
+2026-01-16 21:11:47 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-16 21:12:44 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1313
+2026-01-16 21:28:25 - ERROR - DB Baðlantý Hatasý: 1049 (42000): Unknown database 'buyuk_veri_demo'
+2026-01-16 21:28:49 - INFO - buyuk_veri_demo yüklendi. 10300 satýr.
+2026-01-16 21:30:10 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 514
+2026-01-16 21:31:55 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1029
+2026-01-16 21:32:19 - INFO - ML Çalýþtý: Local Outlier Factor (Yoðunluk), Bulunan: 515
+2026-01-16 21:41:51 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-16 22:17:22 - ERROR - DB Baðlantý Hatasý: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-01-16 22:17:36 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-16 22:24:54 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1258
+2026-01-17 19:38:46 - INFO - buyuk_veri_demo yüklendi. 10300 satýr.
+2026-01-17 19:41:59 - INFO - buyuk_veri_demo yüklendi. 10300 satýr.
+2026-01-17 19:43:50 - INFO - isci yüklendi. 70 satýr.
+2026-01-17 19:46:02 - INFO - isci yüklendi. 70 satýr.
+2026-01-17 20:06:01 - INFO - isci yüklendi. 70 satýr.
+2026-01-17 20:09:42 - INFO - isci yüklendi. 70 satýr.
+2026-01-17 20:26:04 - INFO - isci yüklendi. 70 satýr.
+2026-01-17 20:32:40 - INFO - buyuk_veri_demo yüklendi. 10300 satýr.
+2026-01-17 20:34:30 - INFO - ML Çalýþtý: One-Class SVM (Sýnýr Çizme), Bulunan: 113
+2026-01-17 20:45:30 - INFO - buyuk_veri_demo yüklendi. 10300 satýr.
+2026-01-17 20:45:50 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 515
+2026-01-17 20:47:05 - INFO - ML Çalýþtý: Local Outlier Factor (Yoðunluk), Bulunan: 515
+2026-01-17 20:47:27 - INFO - ML Çalýþtý: One-Class SVM (Sýnýr Çizme), Bulunan: 536
+2026-01-17 20:48:45 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-17 20:49:29 - INFO - Kayýt silindi: 4 adet. Tablo: buyuk_veri_demo
+2026-01-17 20:49:30 - INFO - buyuk_veri_demo yüklendi. 10296 satýr.
+2026-01-17 20:49:35 - ERROR - Log okuma hatasý: 'utf-8' codec can't decode byte 0xfc in position 40: invalid start byte
+2026-01-17 21:41:42 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-17 21:42:56 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: fiyat
+2026-01-17 21:42:57 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-17 21:43:33 - INFO - Kayýt güncellendi: 3 adet. Tablo: eticaret_satis_verisi, Sütun: kategori
+2026-01-17 21:43:34 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-18 16:20:38 - INFO - buyuk_veri_demo yüklendi. 10296 satýr.
+2026-01-18 16:21:00 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 515
+2026-01-18 21:09:46 - ERROR - DB Baðlantý Hatasý: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-01-18 21:11:03 - INFO - buyuk_veri_demo yüklendi. 10296 satýr.
+2026-01-18 21:12:00 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-18 21:12:12 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1262
+2026-01-18 21:22:59 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-18 22:24:59 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-18 22:25:50 - INFO - ML Çalýþtý: Local Outlier Factor (Yoðunluk), Bulunan: 1270
+2026-01-18 22:26:31 - INFO - buyuk_veri_demo yüklendi. 10296 satýr.
+2026-01-18 22:26:43 - INFO - ML Çalýþtý: Local Outlier Factor (Yoðunluk), Bulunan: 515
+2026-01-19 00:08:00 - INFO - buyuk_veri_demo yüklendi. 10296 satýr.
+2026-01-19 00:08:29 - INFO - Kayýt silindi: 1 adet. Tablo: buyuk_veri_demo
+2026-01-19 00:08:29 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 00:09:50 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-19 00:10:24 - INFO - Kayýt silindi: 1 adet. Tablo: eticaret_satis_verisi
+2026-01-19 00:10:25 - INFO - eticaret_satis_verisi yüklendi. 25399 satýr.
+2026-01-19 00:16:10 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 00:23:01 - INFO - eticaret_satis_verisi yüklendi. 25399 satýr.
+2026-01-19 00:23:52 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: fiyat
+2026-01-19 00:23:53 - INFO - eticaret_satis_verisi yüklendi. 25399 satýr.
+2026-01-19 00:25:13 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: kategori
+2026-01-19 00:25:14 - INFO - eticaret_satis_verisi yüklendi. 25399 satýr.
+2026-01-19 00:25:28 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1269
+2026-01-19 00:26:12 - INFO - Kayýt silindi: 1 adet. Tablo: eticaret_satis_verisi
+2026-01-19 00:26:13 - INFO - eticaret_satis_verisi yüklendi. 25398 satýr.
+2026-01-19 00:31:27 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 00:31:31 - INFO - eticaret_satis_verisi yüklendi. 25398 satýr.
+2026-01-19 00:31:31 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 00:31:57 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: fiyat
+2026-01-19 00:31:57 - INFO - ACTION: Manuel Onarim (Sayisal Anomali) | DETAILS: 1 adet kayit 'Medyan ile Deðiþtir' ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 00:31:58 - INFO - eticaret_satis_verisi yüklendi. 25398 satýr.
+2026-01-19 00:32:15 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: kategori
+2026-01-19 00:32:15 - INFO - ACTION: Manuel Onarim (Kategorik) | DETAILS: 1 adet kategorik veri onarildi. Yontem: Yeni Deðer Gir | STATUS: SUCCESS
+2026-01-19 00:32:16 - INFO - eticaret_satis_verisi yüklendi. 25398 satýr.
+2026-01-19 00:32:25 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1263
+2026-01-19 00:32:25 - INFO - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1263 | STATUS: SUCCESS
+2026-01-19 00:32:32 - INFO - Kayýt silindi: 1 adet. Tablo: eticaret_satis_verisi
+2026-01-19 00:32:32 - INFO - ACTION: Kayit Silme (AI Tespit) | DETAILS: 1 adet anomali kaydi silindi. | STATUS: SUCCESS
+2026-01-19 00:32:32 - INFO - eticaret_satis_verisi yüklendi. 25397 satýr.
+2026-01-19 00:32:34 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 00:35:00 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 00:35:28 - INFO - eticaret_satis_verisi yüklendi. 25397 satýr.
+2026-01-19 00:35:28 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 00:35:41 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: adet
+2026-01-19 00:35:41 - INFO - ACTION: Manuel Onarim (Sayisal Anomali) | DETAILS: 1 adet kayit 'Medyan ile Deðiþtir' ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 00:35:41 - INFO - eticaret_satis_verisi yüklendi. 25397 satýr.
+2026-01-19 00:37:26 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 00:37:28 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 00:37:28 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 00:37:41 - INFO - eticaret_satis_verisi yüklendi. 25397 satýr.
+2026-01-19 00:37:41 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 00:45:16 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 00:45:19 - INFO - eticaret_satis_verisi yüklendi. 25397 satýr.
+2026-01-19 00:45:19 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 00:45:33 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: fiyat
+2026-01-19 00:45:33 - INFO - ACTION: Manuel Onarim (Sayisal Anomali) | DETAILS: 1 adet kayit 'Medyan ile Deðiþtir' ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 00:45:33 - INFO - eticaret_satis_verisi yüklendi. 25397 satýr.
+2026-01-19 00:45:44 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: kategori
+2026-01-19 00:45:44 - INFO - ACTION: Manuel Onarim (Kategorik) | DETAILS: 1 adet kategorik veri onarildi. Yontem: Yeni Deðer Gir | STATUS: SUCCESS
+2026-01-19 00:45:45 - INFO - eticaret_satis_verisi yüklendi. 25397 satýr.
+2026-01-19 00:46:00 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1248
+2026-01-19 00:46:00 - INFO - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1248 | STATUS: SUCCESS
+2026-01-19 00:46:10 - INFO - Kayýt silindi: 1 adet. Tablo: eticaret_satis_verisi
+2026-01-19 00:46:10 - INFO - ACTION: Kayit Silme (AI Tespit) | DETAILS: 1 adet anomali kaydi silindi. | STATUS: SUCCESS
+2026-01-19 00:46:11 - INFO - eticaret_satis_verisi yüklendi. 25396 satýr.
+2026-01-19 00:46:13 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 00:55:19 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 00:55:25 - INFO - eticaret_satis_verisi yüklendi. 25396 satýr.
+2026-01-19 00:55:25 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 00:55:49 - INFO - Kayýt güncellendi: 3 adet. Tablo: eticaret_satis_verisi, Sütun: adet
+2026-01-19 00:55:49 - INFO - ACTION: Manuel Onarim (Sayisal Anomali) | DETAILS: 3 adet kayit 'Medyan ile Deðiþtir' ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 00:55:49 - INFO - eticaret_satis_verisi yüklendi. 25396 satýr.
+2026-01-19 00:56:08 - INFO - Kayýt güncellendi: 1 adet. Tablo: eticaret_satis_verisi, Sütun: kategori
+2026-01-19 00:56:08 - INFO - ACTION: Manuel Onarim (Kategorik) | DETAILS: 1 adet kategorik veri onarildi. Yontem: Yeni Deðer Gir | STATUS: SUCCESS
+2026-01-19 00:56:08 - INFO - eticaret_satis_verisi yüklendi. 25396 satýr.
+2026-01-19 00:56:29 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1258
+2026-01-19 00:56:29 - INFO - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1258 | STATUS: SUCCESS
+2026-01-19 00:56:46 - INFO - Kayýt silindi: 1 adet. Tablo: eticaret_satis_verisi
+2026-01-19 00:56:46 - INFO - ACTION: Kayit Silme (AI Tespit) | DETAILS: 1 adet anomali kaydi silindi. | STATUS: SUCCESS
+2026-01-19 00:56:47 - INFO - eticaret_satis_verisi yüklendi. 25395 satýr.
+2026-01-19 00:56:53 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 00:59:26 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 00:59:31 - INFO - eticaret_satis_verisi yüklendi. 25395 satýr.
+2026-01-19 00:59:31 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 00:59:43 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1269
+2026-01-19 00:59:43 - INFO - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1269 | STATUS: SUCCESS
+2026-01-19 00:59:47 - INFO - Kayýt güncellendi: 1269 adet. Tablo: eticaret_satis_verisi, Sütun: fiyat
+2026-01-19 00:59:47 - INFO - Kayýt güncellendi: 1269 adet. Tablo: eticaret_satis_verisi, Sütun: adet
+2026-01-19 00:59:48 - INFO - Kayýt güncellendi: 1269 adet. Tablo: eticaret_satis_verisi, Sütun: toplam_tutar
+2026-01-19 00:59:48 - INFO - ACTION: Otonom Onarim (AI) | DETAILS: 1269 adet kayit Medyan degeri ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 00:59:50 - INFO - eticaret_satis_verisi yüklendi. 25395 satýr.
+2026-01-19 01:00:10 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:05:22 - ERROR - DB Baðlantý Hatasý: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-01-19 01:05:22 - ERROR - PROCESS: Veritabani Baglantisi | ERROR: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-01-19 01:05:29 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: retaildb | STATUS: SUCCESS
+2026-01-19 01:05:33 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-19 01:05:33 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: retail_sales | STATUS: SUCCESS
+2026-01-19 01:05:50 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1310
+2026-01-19 01:05:50 - INFO - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1310 | STATUS: SUCCESS
+2026-01-19 01:06:16 - INFO - Kayýt güncellendi: 1310 adet. Tablo: retail_sales, Sütun: Quantity
+2026-01-19 01:06:16 - INFO - ACTION: Otonom Onarim (AI) | DETAILS: 1310 adet kayit Medyan degeri ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 01:06:17 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-19 01:06:22 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:19:17 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: retaildb | STATUS: SUCCESS
+2026-01-19 01:19:20 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-19 01:19:20 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: retail_sales | STATUS: SUCCESS
+2026-01-19 01:19:46 - INFO - Kayýt güncellendi: 2 adet. Tablo: retail_sales, Sütun: Country
+2026-01-19 01:19:46 - INFO - ACTION: Manuel Onarim (Kategorik) | DETAILS: 2 adet kategorik veri onarildi. Yontem: Mod (En Sýk) | STATUS: SUCCESS
+2026-01-19 01:19:47 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-19 01:20:02 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1313
+2026-01-19 01:20:02 - INFO - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1313 | STATUS: SUCCESS
+2026-01-19 01:21:01 - INFO - Kayýt güncellendi: 1313 adet. Tablo: retail_sales, Sütun: Quantity
+2026-01-19 01:21:01 - INFO - ACTION: Otonom Onarim (AI) | DETAILS: 1313 adet kayit Medyan degeri ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 01:21:03 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-19 01:21:07 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:35:11 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 01:35:38 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 01:35:38 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 01:35:51 - INFO - eticaret_satis_verisi yüklendi. 25395 satýr.
+2026-01-19 01:35:51 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 01:36:12 - INFO - Kayýt silindi: 3 adet. Tablo: eticaret_satis_verisi
+2026-01-19 01:36:12 - INFO - ACTION: Kayit Silme (Sayisal Anomali) | DETAILS: 3 adet anomali kaydi silindi. | STATUS: SUCCESS
+2026-01-19 01:36:13 - INFO - eticaret_satis_verisi yüklendi. 25392 satýr.
+2026-01-19 01:36:21 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1267
+2026-01-19 01:36:21 - INFO - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1267 | STATUS: SUCCESS
+2026-01-19 01:36:25 - INFO - Kayýt güncellendi: 1267 adet. Tablo: eticaret_satis_verisi, Sütun: fiyat
+2026-01-19 01:36:26 - INFO - Kayýt güncellendi: 1267 adet. Tablo: eticaret_satis_verisi, Sütun: adet
+2026-01-19 01:36:26 - INFO - ACTION: Otonom Onarim (AI) | DETAILS: 1267 adet kayit Medyan degeri ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 01:36:27 - INFO - eticaret_satis_verisi yüklendi. 25392 satýr.
+2026-01-19 01:36:28 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:36:33 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:39:17 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: isci_veritabani | STATUS: SUCCESS
+2026-01-19 01:39:20 - INFO - isci yüklendi. 70 satýr.
+2026-01-19 01:39:20 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: isci | STATUS: SUCCESS
+2026-01-19 01:39:22 - INFO - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:47:00 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: isci_veritabani | STATUS: SUCCESS
+2026-01-19 01:47:03 - INFO - isci yüklendi. 70 satýr.
+2026-01-19 01:47:03 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: isci | STATUS: SUCCESS
+2026-01-19 01:52:19 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: retaildb | STATUS: SUCCESS
+2026-01-19 01:52:21 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-19 01:52:21 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: retail_sales | STATUS: SUCCESS
+2026-01-19 01:53:05 - INFO - Kayýt güncellendi: 2125 adet. Tablo: retail_sales, Sütun: Quantity
+2026-01-19 01:53:05 - INFO - ACTION: Onarim (Sayisal) | DETAILS: 2125 adet onarildi: Medyan ile Deðiþtir | STATUS: SUCCESS
+2026-01-19 01:53:06 - INFO - retail_sales yüklendi. 26254 satýr.
+2026-01-19 01:53:11 - INFO - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-19 01:55:51 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 01:55:58 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 01:55:58 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 13:59:41 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 13:59:43 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 13:59:43 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 14:00:18 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:00:52 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 508
+2026-01-19 14:00:52 - INFO - ACTION: AI Analizi | DETAILS: 508 anomali bulundu | STATUS: SUCCESS
+2026-01-19 14:04:17 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:04:22 - INFO - eticaret_satis_verisi yüklendi. 25392 satýr.
+2026-01-19 14:04:22 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 14:10:02 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:10:04 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 14:10:04 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 14:14:59 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 514
+2026-01-19 14:14:59 - INFO - ACTION: AI Analizi | DETAILS: 514 anomali bulundu | STATUS: SUCCESS
+2026-01-19 14:20:24 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:20:26 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 14:20:26 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 14:20:29 - INFO - eticaret_satis_verisi yüklendi. 25392 satýr.
+2026-01-19 14:20:29 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 14:21:23 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1265
+2026-01-19 14:21:23 - INFO - ACTION: AI Analizi | DETAILS: 1265 anomali bulundu | STATUS: SUCCESS
+2026-01-19 19:52:19 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 19:52:22 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-19 19:52:22 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 19:52:24 - INFO - eticaret_satis_verisi yüklendi. 25392 satýr.
+2026-01-19 19:52:24 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 19:52:53 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1263
+2026-01-19 19:52:53 - INFO - ACTION: AI Analizi | DETAILS: 1263 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:27:04 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 02:27:08 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-20 02:27:08 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 02:31:24 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 510
+2026-01-20 02:31:47 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 508
+2026-01-20 02:31:47 - INFO - ACTION: AI Analizi | DETAILS: 508 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:33:16 - INFO - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-20 02:37:18 - ERROR - DB Baðlantý Hatasý: 1049 (42000): Unknown database 'okul'
+2026-01-20 02:37:18 - ERROR - PROCESS: Veritabani Baglantisi | ERROR: 1049 (42000): Unknown database 'okul'
+2026-01-20 02:37:38 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: isci | STATUS: SUCCESS
+2026-01-20 02:37:42 - INFO - yas_fiyat yüklendi. 98 satýr.
+2026-01-20 02:37:42 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: yas_fiyat | STATUS: SUCCESS
+2026-01-20 02:38:10 - INFO - Kayýt güncellendi: 3 adet. Tablo: yas_fiyat, Sütun: yas
+2026-01-20 02:38:10 - INFO - ACTION: Onarim (Sayisal) | DETAILS: 3 adet onarildi: Medyan ile Deðiþtir | STATUS: SUCCESS
+2026-01-20 02:38:10 - INFO - yas_fiyat yüklendi. 98 satýr.
+2026-01-20 02:38:20 - INFO - Kayýt güncellendi: 1 adet. Tablo: yas_fiyat, Sütun: yas
+2026-01-20 02:38:20 - INFO - ACTION: Onarim (Sayisal) | DETAILS: 1 adet onarildi: Medyan ile Deðiþtir | STATUS: SUCCESS
+2026-01-20 02:38:20 - INFO - yas_fiyat yüklendi. 98 satýr.
+2026-01-20 02:38:47 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 5
+2026-01-20 02:38:47 - INFO - ACTION: AI Analizi | DETAILS: 5 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:39:10 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: isci | STATUS: SUCCESS
+2026-01-20 02:39:12 - INFO - yas_fiyat yüklendi. 98 satýr.
+2026-01-20 02:39:12 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: yas_fiyat | STATUS: SUCCESS
+2026-01-20 02:39:17 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 5
+2026-01-20 02:39:17 - INFO - ACTION: AI Analizi | DETAILS: 5 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:39:48 - INFO - Kayýt güncellendi: 5 adet. Tablo: yas_fiyat, Sütun: yas
+2026-01-20 02:39:49 - INFO - Kayýt güncellendi: 5 adet. Tablo: yas_fiyat, Sütun: fiyat
+2026-01-20 02:39:49 - INFO - ACTION: Otonom Onarim | DETAILS: 5 kayit onarildi | STATUS: SUCCESS
+2026-01-20 02:39:50 - INFO - yas_fiyat yüklendi. 98 satýr.
+2026-01-20 09:51:44 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 09:51:46 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-20 09:51:46 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:03:23 - ERROR - DB Baðlantý Hatasý: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-01-20 10:03:23 - ERROR - PROCESS: Veritabani Baglantisi | ERROR: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-01-20 10:03:30 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:03:32 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-20 10:03:32 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:08:27 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:08:29 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-20 10:08:29 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:10:35 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 10:10:38 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-20 10:10:38 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:11:09 - INFO - eticaret_satis_verisi yüklendi. 25392 satýr.
+2026-01-20 10:11:09 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:12:12 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-20 10:12:12 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:14:28 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 10:14:31 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-20 10:14:31 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:16:03 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:16:06 - INFO - eticaret_satis_verisi yüklendi. 25400 satýr.
+2026-01-20 10:16:06 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:16:12 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 10:16:14 - INFO - buyuk_veri_demo yüklendi. 10295 satýr.
+2026-01-20 10:16:14 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:29:53 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:29:55 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 10:29:55 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 10:33:30 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:33:34 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 10:33:34 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 10:51:47 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:51:56 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 10:51:56 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 11:37:40 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 11:37:52 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 11:38:01 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 11:38:01 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 11:41:58 - INFO - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-20 12:48:11 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 12:48:11 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 12:52:19 - INFO - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-20 14:08:19 - INFO - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 14:08:23 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 14:08:23 - INFO - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 14:08:56 - INFO - ACTION: Onarim (Eksik Veri) | DETAILS: 334 adet onarildi: Medyan | STATUS: SUCCESS
+2026-01-20 14:08:57 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 14:09:56 - INFO - ACTION: Onarim (Grup Bazli) | DETAILS: 167 onarildi: Medyan (Grup Bazlý) | STATUS: SUCCESS
+2026-01-20 14:09:57 - INFO - personel_verisi_buyuk yüklendi. 24000 satýr.
+2026-01-20 14:10:56 - INFO - Kayýt silindi: 336 adet. Tablo: personel_verisi_buyuk
+2026-01-20 14:10:56 - INFO - ACTION: Silme (Kategorik) | DETAILS: 336 silindi | STATUS: SUCCESS
+2026-01-20 14:10:57 - INFO - personel_verisi_buyuk yüklendi. 23664 satýr.
+2026-01-20 14:11:38 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1183
+2026-01-20 14:11:38 - INFO - ACTION: AI Analizi | DETAILS: 1183 anomali bulundu | STATUS: SUCCESS
+2026-01-20 14:12:08 - INFO - Kayýt güncellendi: 1183 adet. Tablo: personel_verisi_buyuk, Sütun: yas
+2026-01-20 14:12:09 - INFO - Kayýt güncellendi: 1183 adet. Tablo: personel_verisi_buyuk, Sütun: maas
+2026-01-20 14:12:09 - INFO - ACTION: Otonom Onarim | DETAILS: 1183 kayit onarildi | STATUS: SUCCESS
+2026-01-20 14:12:11 - INFO - personel_verisi_buyuk yüklendi. 23664 satýr.
+2026-01-20 14:12:21 - INFO - ML Çalýþtý: Isolation Forest (Genel), Bulunan: 1183
+2026-01-20 14:12:21 - INFO - ACTION: AI Analizi | DETAILS: 1183 anomali bulundu | STATUS: SUCCESS
+2026-01-20 14:13:31 - INFO - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS

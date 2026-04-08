@@ -1,0 +1,98 @@
+2026-01-19 00:03:32 - [INFO] - ACTION: Daily Report Job | DETAILS: Automatic reporting process started via scheduler. | STATUS: STARTED
+2026-01-19 00:03:32 - [INFO] - ACTION: Daily Report Job | DETAILS: Report created successfully at: reports/Rapor_20260119_000332.txt | STATUS: SUCCESS
+2026-01-19 00:06:43 - [INFO] - ACTION: Daily Report Job | DETAILS: Automatic reporting process started via scheduler. | STATUS: STARTED
+2026-01-19 00:06:43 - [INFO] - ACTION: Daily Report Job | DETAILS: Report created successfully at: reports/Rapor_20260119_000643.txt | STATUS: SUCCESS
+2026-01-19 01:19:17 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: retaildb | STATUS: SUCCESS
+2026-01-19 01:19:20 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: retail_sales | STATUS: SUCCESS
+2026-01-19 01:19:46 - [INFO] - ACTION: Manuel Onarim (Kategorik) | DETAILS: 2 adet kategorik veri onarildi. Yontem: Mod (En Sık) | STATUS: SUCCESS
+2026-01-19 01:20:02 - [INFO] - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1313 | STATUS: SUCCESS
+2026-01-19 01:21:01 - [INFO] - ACTION: Otonom Onarim (AI) | DETAILS: 1313 adet kayit Medyan degeri ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 01:21:07 - [INFO] - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:35:11 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 01:35:38 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 01:35:51 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 01:36:12 - [INFO] - ACTION: Kayit Silme (Sayisal Anomali) | DETAILS: 3 adet anomali kaydi silindi. | STATUS: SUCCESS
+2026-01-19 01:36:21 - [INFO] - ACTION: AI Analizi Baslatildi | DETAILS: Model: Genel Anomali Tespiti (Isolation Forest), Bulunan Hata: 1267 | STATUS: SUCCESS
+2026-01-19 01:36:26 - [INFO] - ACTION: Otonom Onarim (AI) | DETAILS: 1267 adet kayit Medyan degeri ile duzeltildi. | STATUS: SUCCESS
+2026-01-19 01:36:28 - [INFO] - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:36:33 - [INFO] - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:39:17 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: isci_veritabani | STATUS: SUCCESS
+2026-01-19 01:39:20 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: isci | STATUS: SUCCESS
+2026-01-19 01:39:22 - [INFO] - ACTION: Raporlama | DETAILS: PDF Rapor olusturuldu. | STATUS: SUCCESS
+2026-01-19 01:47:00 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici veritabanina baglandi: isci_veritabani | STATUS: SUCCESS
+2026-01-19 01:47:03 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo yuklendi: isci | STATUS: SUCCESS
+2026-01-19 01:52:19 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: retaildb | STATUS: SUCCESS
+2026-01-19 01:52:21 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: retail_sales | STATUS: SUCCESS
+2026-01-19 01:53:05 - [INFO] - ACTION: Onarim (Sayisal) | DETAILS: 2125 adet onarildi: Medyan ile Değiştir | STATUS: SUCCESS
+2026-01-19 01:53:11 - [INFO] - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-19 01:55:51 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 01:55:58 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 13:59:41 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 13:59:43 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 14:00:18 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:00:52 - [INFO] - ACTION: AI Analizi | DETAILS: 508 anomali bulundu | STATUS: SUCCESS
+2026-01-19 14:04:17 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:04:22 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 14:10:02 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:10:04 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 14:14:59 - [INFO] - ACTION: AI Analizi | DETAILS: 514 anomali bulundu | STATUS: SUCCESS
+2026-01-19 14:20:24 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 14:20:26 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 14:20:29 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 14:21:23 - [INFO] - ACTION: AI Analizi | DETAILS: 1265 anomali bulundu | STATUS: SUCCESS
+2026-01-19 19:52:19 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-19 19:52:22 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-19 19:52:24 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-19 19:52:53 - [INFO] - ACTION: AI Analizi | DETAILS: 1263 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:27:04 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 02:27:08 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 02:31:47 - [INFO] - ACTION: AI Analizi | DETAILS: 508 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:33:16 - [INFO] - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-20 02:37:18 - [ERROR] - PROCESS: Veritabani Baglantisi | ERROR: 1049 (42000): Unknown database 'okul'
+2026-01-20 02:37:38 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: isci | STATUS: SUCCESS
+2026-01-20 02:37:42 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: yas_fiyat | STATUS: SUCCESS
+2026-01-20 02:38:10 - [INFO] - ACTION: Onarim (Sayisal) | DETAILS: 3 adet onarildi: Medyan ile Değiştir | STATUS: SUCCESS
+2026-01-20 02:38:20 - [INFO] - ACTION: Onarim (Sayisal) | DETAILS: 1 adet onarildi: Medyan ile Değiştir | STATUS: SUCCESS
+2026-01-20 02:38:47 - [INFO] - ACTION: AI Analizi | DETAILS: 5 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:39:10 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: isci | STATUS: SUCCESS
+2026-01-20 02:39:12 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: yas_fiyat | STATUS: SUCCESS
+2026-01-20 02:39:17 - [INFO] - ACTION: AI Analizi | DETAILS: 5 anomali bulundu | STATUS: SUCCESS
+2026-01-20 02:39:49 - [INFO] - ACTION: Otonom Onarim | DETAILS: 5 kayit onarildi | STATUS: SUCCESS
+2026-01-20 09:51:44 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 09:51:46 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:03:23 - [ERROR] - PROCESS: Veritabani Baglantisi | ERROR: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-01-20 10:03:30 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:03:32 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:08:27 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:08:29 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:10:35 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 10:10:38 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:11:09 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:12:12 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:14:28 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 10:14:31 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:16:03 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:16:06 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: eticaret_satis_verisi | STATUS: SUCCESS
+2026-01-20 10:16:12 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: loan_db | STATUS: SUCCESS
+2026-01-20 10:16:14 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: buyuk_veri_demo | STATUS: SUCCESS
+2026-01-20 10:29:53 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:29:55 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 10:33:30 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:33:34 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 10:51:47 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 10:51:56 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 11:37:40 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 11:37:52 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 11:38:01 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 11:41:58 - [INFO] - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-20 12:48:11 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 12:52:19 - [INFO] - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
+2026-01-20 14:08:19 - [INFO] - ACTION: Sistem Girisi | DETAILS: Kullanici baglandi: demo | STATUS: SUCCESS
+2026-01-20 14:08:23 - [INFO] - ACTION: Veri Yukleme | DETAILS: Tablo: personel_verisi_buyuk | STATUS: SUCCESS
+2026-01-20 14:08:56 - [INFO] - ACTION: Onarim (Eksik Veri) | DETAILS: 334 adet onarildi: Medyan | STATUS: SUCCESS
+2026-01-20 14:09:56 - [INFO] - ACTION: Onarim (Grup Bazli) | DETAILS: 167 onarildi: Medyan (Grup Bazlı) | STATUS: SUCCESS
+2026-01-20 14:10:56 - [INFO] - ACTION: Silme (Kategorik) | DETAILS: 336 silindi | STATUS: SUCCESS
+2026-01-20 14:11:38 - [INFO] - ACTION: AI Analizi | DETAILS: 1183 anomali bulundu | STATUS: SUCCESS
+2026-01-20 14:12:09 - [INFO] - ACTION: Otonom Onarim | DETAILS: 1183 kayit onarildi | STATUS: SUCCESS
+2026-01-20 14:12:21 - [INFO] - ACTION: AI Analizi | DETAILS: 1183 anomali bulundu | STATUS: SUCCESS
+2026-01-20 14:13:31 - [INFO] - ACTION: Raporlama | DETAILS: PDF olusturuldu | STATUS: SUCCESS
